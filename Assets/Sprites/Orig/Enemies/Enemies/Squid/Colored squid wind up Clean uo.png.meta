@@ -1,0 +1,433 @@
+fileFormatVersion: 2
+guid: 11d3c4227cc29494fa9fcc4b7e203e3e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -622958282109081280
+    second: Colored squid wind up Clean uo_0
+  - first:
+      213: 3675192539534316095
+    second: Colored squid wind up Clean uo_1
+  - first:
+      213: -3027532076599469820
+    second: Colored squid wind up Clean uo_2
+  - first:
+      213: -2102332310138913333
+    second: Colored squid wind up Clean uo_3
+  - first:
+      213: -6999872555192645772
+    second: Colored squid wind up Clean uo_4
+  - first:
+      213: -1983102201803623633
+    second: Colored squid wind up Clean uo_5
+  - first:
+      213: -5692449203762771709
+    second: Colored squid wind up Clean uo_6
+  - first:
+      213: -8527829921535399205
+    second: Colored squid wind up Clean uo_7
+  - first:
+      213: 19894076333286444
+    second: Colored squid wind up Clean uo_8
+  - first:
+      213: -2683629878845066297
+    second: Colored squid wind up Clean uo_9
+  - first:
+      213: 440925266927338831
+    second: Colored squid wind up Clean uo_10
+  - first:
+      213: -1104060528971192918
+    second: Colored squid wind up Clean uo_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 90
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Colored squid wind up Clean uo_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 26
+        width: 64
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04920053ebeca57f0800000000000000
+      internalID: -622958282109081280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Colored squid wind up Clean uo_1
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 27
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32db188428e00330800000000000000
+      internalID: 3675192539534316095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Colored squid wind up Clean uo_2
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 25
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409103ced9b0cf5d0800000000000000
+      internalID: -3027532076599469820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Colored squid wind up Clean uo_3
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 26
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdf75e07e303d2e0800000000000000
+      internalID: -2102332310138913333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Colored squid wind up Clean uo_4
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 26
+        width: 63
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4778cba7ff47bde90800000000000000
+      internalID: -6999872555192645772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Colored squid wind up Clean uo_5
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 26
+        width: 63
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23333ced0b9a74e0800000000000000
+      internalID: -1983102201803623633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Colored squid wind up Clean uo_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 27
+        width: 60
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309c3cbeb9b5001b0800000000000000
+      internalID: -5692449203762771709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Colored squid wind up Clean uo_7
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 28
+        width: 60
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda6fe56edf07a980800000000000000
+      internalID: -8527829921535399205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Colored squid wind up Clean uo_8
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 27
+        width: 60
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24eaf89e8da64000800000000000000
+      internalID: 19894076333286444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Colored squid wind up Clean uo_9
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 22
+        width: 61
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3b0daf7d4d1cad0800000000000000
+      internalID: -2683629878845066297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Colored squid wind up Clean uo_10
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 25
+        width: 60
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45c2b3b13b7e1600800000000000000
+      internalID: 440925266927338831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4573b5044c42d724dad717e6f988fe96
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Colored squid wind up Clean uo_0: -622958282109081280
+      Colored squid wind up Clean uo_1: 3675192539534316095
+      Colored squid wind up Clean uo_10: 440925266927338831
+      Colored squid wind up Clean uo_11: -1104060528971192918
+      Colored squid wind up Clean uo_2: -3027532076599469820
+      Colored squid wind up Clean uo_3: -2102332310138913333
+      Colored squid wind up Clean uo_4: -6999872555192645772
+      Colored squid wind up Clean uo_5: -1983102201803623633
+      Colored squid wind up Clean uo_6: -5692449203762771709
+      Colored squid wind up Clean uo_7: -8527829921535399205
+      Colored squid wind up Clean uo_8: 19894076333286444
+      Colored squid wind up Clean uo_9: -2683629878845066297
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
